@@ -1,0 +1,35 @@
+{
+  "name": "phantom-deps",
+  "version": "1.0.0",
+  "description": "Find imports referencing packages not declared in your package.json. Catches undeclared dependencies that work locally but break on clean install.",
+  "main": "src/index.js",
+  "bin": {
+    "phantom-deps": "src/cli.js"
+  },
+  "scripts": {
+    "test": "node --test __tests__/scan.test.js"
+  },
+  "keywords": [
+    "phantom-dependencies",
+    "undeclared-dependencies",
+    "missing-dependencies",
+    "package-json",
+    "lint",
+    "ci",
+    "monorepo",
+    "static-analysis",
+    "devtools",
+    "cli"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "src"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mivirize/phantom-deps"
+  }
+}
